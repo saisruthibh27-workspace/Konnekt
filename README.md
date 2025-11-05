@@ -1,8 +1,14 @@
 # Konnket
 **Project Description:**
-Konnekt is a business communication platform where in the users work together by connecting through chat rooms.
+Konnekt is a communication platform where in the users work together by connecting through chat rooms.
 These chat rooms are segregated into public and private rooms.Any user can enter public chat rooms where as private chat rooms need room code to enter.
 There can also be one on one chat between the users.
+
+### 🤝 Acknowledgment
+This project was developed as part of the WISE Program project submission.  
+It was a collaborative effort by our team, with each member contributing to the design, development, and testing.  
+We would also like to express our sincere gratitude to our faculty mentors for their continuous guidance, support, and valuable feedback throughout the project.
+
 
 **Team members:**
 
